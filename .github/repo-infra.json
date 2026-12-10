@@ -10,5 +10,6 @@
   ],
   "release_assets": [
     "oposs_eltek_sp2-*.mkp"
-  ]
+  ],
+  "checkmk_exchange_icon": "Power"
 }
