@@ -22,7 +22,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ## 0.3.1 - 2026-11-11
 ### Fixed
 - Graphs of the Rectifier Status services started empty after the move from
-  the old oegig-plugins `eltek_sp2` check: the output current and input voltage
+  the old `eltek_sp2` check: the output current and input voltage
   recorded before were not shown. They are now shown as one continuous line
   with the new values, after `cmk -R`.
 
@@ -78,7 +78,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## 0.1.0 - 2026-03-04
 ### New
-- Initial migration from oegig-plugins to Checkmk 2.3.x v2 API
+- Initial migration from the legacy plugin to Checkmk 2.3.x v2 API
 - Single SNMPSection with 11 SNMP tree fetches
 - 11 check plugins: Power System Status, Power System Mode, Mains Voltage,
   Mains Failure, Number of Rectifiers, Rectifier Current, Rectifier Capacity,

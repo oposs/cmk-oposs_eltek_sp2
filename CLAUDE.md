@@ -1,7 +1,7 @@
 # cmk-oposs_eltek_sp2
 
 Checkmk SNMP plugin for Eltek Smartpack S power supply systems.
-Migrated from oegig-plugins to Checkmk 2.3.x v2 API.
+Migrated from a legacy plugin to Checkmk 2.3.x v2 API.
 
 ## Components
 
